@@ -1,0 +1,19 @@
+# Ignore patterns for DVC
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.env
+.venv/
+venv/
+env/
+*.log
+.ipynb_checkpoints/
+.vscode/
+.idea/
